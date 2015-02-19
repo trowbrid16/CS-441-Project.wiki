@@ -1,11 +1,11 @@
-Welcome to Team C1's Project wiki!
+#Welcome to Team C1's Project Wiki#
 Please see the side bar for a list of available documents
 
-Team Members:
+##Team Members:##
 Parker Kimball
 Kenny Trowbridge
 Casey Sigelmann
 
-Incorporated Documents
--Team Charter
--Test Session 0
+###Incorporated Documents###
++Team Charter
++Test Session 0
