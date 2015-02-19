@@ -1,10 +1,11 @@
 #Test Session Suite 0#
-Product Name: Green Lane Reports
+Product Name: Green Lane Reports  
 Team Members: Kenny Trowbridge, Parker Kimball, Casey Sigelmann
 
 ###Setup Information###
 1.  Have a computer with internet connection
-2.  Open a web browser
+2.  Open a web browser  
+3.  Log into your UP email
 
 ###Test Case Number: C1-0-00###
 _Author: Parker Kimball_  
