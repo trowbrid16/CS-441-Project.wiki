@@ -6,6 +6,6 @@ Parker Kimball
 Kenny Trowbridge  
 Casey Sigelmann  
 
-###Incorporated Documents###
+###Finalized Documents###
 +Team Charter  
 +Test Session 0  
