@@ -9,3 +9,4 @@ Casey Sigelmann
 ###Finalized Documents###
 +Team Charter  
 +Test Session 0  
++Test Session 1  
