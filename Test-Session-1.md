@@ -9,11 +9,14 @@ Team Members: Kenny Trowbridge, Parker Kimball, Casey Sigelmann
 
 ###Test Case Number: C1-0-01###
 _Author: Parker Kimball_  
-_Name: "Display a dummy GUI"_  
+_Name: "Display a Dummy GUI"_  
 Purpose: "To have a hard-coded visualization published that the user can see"  
 Precondition: "Have a computer with internet access"  
 Steps:  
 1.   Open web browser  
-2.   Go to url: <URL here>
+2.   Go to url: https://github.com/trowbrid16/CS-441-Project
+3.   Download ZIP file of the project
+4.   Extract the ZIP, locate the Index.html file
+5.   Drag the Index.html file onto a new window in web browser
 
-Postcondition: "You should see a webpage with a heading that reads "Portland Bike Accidents", and a bar graph with data from 3 pre-selected streets displayed. A list of streets that the user will eventually be able to select from to populate the graph will be found beneath the graph, along with simple instructions explaining how the user will use the site."
+Postcondition: "You should see a webpage with a heading that reads "Portland Bike Accidents", and a bar graph with data from 3 pre-selected streets displayed. A list of streets that the user will eventually be able to select from  will be found beneath the graph, along with simple instructions explaining how the user will use the site."
