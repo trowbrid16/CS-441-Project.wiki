@@ -8,7 +8,7 @@ Team Members: Kenny Trowbridge, Parker Kimball, Casey Sigelmann
 3.  Log into your UP email
   
   
-###Test Case Number: C1-0-01###
+###Test Case Number: C1-1-01###
 _Author: Parker Kimball_  
 _Name: "Display a Dummy GUI"_  
   
