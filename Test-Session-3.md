@@ -7,7 +7,7 @@ Team Members: Kenny Trowbridge, Parker Kimball, Casey Sigelmann
 2.  Open a web browser
   
   
-###Test Case Number: C1-2-00###
+###Test Case Number: C1-3-00###
 _Author: Kenny Trowbridge_  
 _Name: "Graph the Data"_  
   
