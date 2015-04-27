@@ -21,4 +21,4 @@ Steps:
 4.   Extract the ZIP, locate the Index.html file in the public folder 
 5.   Drag the Index.html file onto a new window in web browser  
   
-Postcondition: "You should see a graph in the center of the page with a few sample streets pre-selected and their data displayed on the graph. You should also be able to deselect/select up to five streets from the check boxes just below the graph. After selecting the streets, the graph should add/remove bars to the graph depending on how many check boxes are selected.
+Postcondition: "You should see a graph in the center of the page. You should also be able to deselect/select up to five streets from the check boxes just below the graph. After selecting the streets, the graph should add/remove bars to the graph depending on how many check boxes are selected.
